@@ -1,0 +1,153 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #153677, #4e085f);
+}
+
+.container {
+  background: #fff;
+  width: 100%;
+  max-width: 540px;
+  margin: 100px auto auto;
+  text-align: center;
+  border-radius: 10px;
+  padding: 40px 30px 50px;
+}
+
+h2 {
+  color: rgb(0, 39, 101);
+  margin-bottom: 20px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #edeef0;
+  border-radius: 30px;
+  padding-left: 20px;
+  margin-bottom: 25px;
+}
+
+.row input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 10px;
+}
+
+.row button {
+  border: none;
+  outline: none;
+  padding: 16px 50px;
+  background: #ff5945;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 40px;
+}
+
+ul {
+  position: relative;
+  list-style: none;
+}
+
+ul li {
+  max-width: 360px;
+  margin-left: 25px;
+  margin-block: 30px;
+  font-size: 18px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  cursor: pointer;
+  user-select: none;
+  text-align: left;
+  word-break: break-all;
+}
+
+.span {
+  position: absolute;
+  right: 10px;
+  top: -6px;
+  font-size: 30px;
+  background: none;
+  padding: 3px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.span:hover {
+  color: #ff5945;
+  transform: scale(1.4);
+}
+
+ul button {
+  margin-right: 10px;
+}
+
+.edit {
+  position: absolute;
+  right: 45px;
+  top: 0px;
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: none;
+  font-size: 12px;
+  color: white;
+  background: gray;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.edit:hover {
+  background-color: #ff5945;
+  transform: scale(1.1);
+}
+
+.completed {
+  text-decoration: line-through;
+  color: red;
+}
+
+@media screen and (max-width: 600px) {
+  .container {
+    max-width: 360px;
+    padding: 40px 30px 40px;
+  }
+
+  .row {
+    padding-left: 10px;
+    margin-bottom: 40px;
+  }
+
+  .updateBtn {
+    padding: 16px 10px;
+  }
+
+  .row button {
+    padding: 14px 20px;
+  }
+
+  ul li {
+    margin-left: 10px;
+  }
+
+  .span {
+    right: -3px;
+    top: -13px;
+    color: black;
+  }
+
+  .edit {
+    right: 30px;
+    font-size: 10px;
+  }
+}
